@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         cardElements.forEach((card, index) => {
             // Check if a dog exists at this index in the data array
             if (dogs[index]) {
+
                 const dog = dogs[index];
 
                 // Update the dog's image
