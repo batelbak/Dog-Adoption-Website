@@ -1,0 +1,81 @@
+/* Container for the specific dog details */
+.dog-detail-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Dog Image Styling - Critical requirement: object-fit: cover */
+#dog-image {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Information text styling */
+.dog-info {
+    text-align: left;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.dog-info p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* Adopt Me button styling */
+#adopt-link {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 20px 0;
+    transition: background-color 0.3s;
+}
+
+#adopt-link:hover {
+    background-color: #218838;
+}
+
+/* Navigation Buttons Styling */
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.navigation button {
+    padding: 10px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.navigation button:hover {
+    background-color: #0056b3;
+}
+
+/* Back link styling */
+a[href="index.html"] {
+    display: block;
+    margin-top: 20px;
+    color: #666;
+    text-decoration: underline;
+}
